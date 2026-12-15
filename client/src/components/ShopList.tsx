@@ -73,16 +73,6 @@ export function ShopList({ shops, selectedId, onSelect }: Props) {
                     )}
                   </dd>
                 </div>
-                <div>
-                  <dt>Tatoueurs</dt>
-                  <dd>
-                    {shop.artistCount != null ? (
-                      shop.artistCount
-                    ) : (
-                      <span className="na">non disponible</span>
-                    )}
-                  </dd>
-                </div>
               </dl>
 
               <div className="shop-links">

@@ -1,7 +1,7 @@
 .shop-map {
   height: 100%;
   min-height: 280px;
-  border: 1px solid var(--border);
+  border: 1px dashed var(--border);
   overflow: hidden;
 }
 
@@ -38,7 +38,7 @@
   color: var(--text);
   border-radius: var(--radius);
   box-shadow: none;
-  border: 1px solid var(--border);
+  border: 1px dashed var(--border);
 }
 
 .leaflet-popup-tip {
@@ -57,6 +57,6 @@
   margin: 2px;
   border-radius: 50%;
   background: var(--accent);
-  border: 2px solid #0e0e10;
+  border: 2px dashed #0e0e10;
   box-shadow: 0 0 0 1px var(--accent-dim);
 }
