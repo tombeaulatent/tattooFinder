@@ -1,0 +1,62 @@
+.shop-map {
+  height: 100%;
+  min-height: 280px;
+  border: 1px solid var(--border);
+  overflow: hidden;
+}
+
+.shop-map__inner {
+  width: 100%;
+  height: 100%;
+  min-height: 280px;
+  background: var(--bg-elevated);
+}
+
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: var(--bg-elevated);
+}
+
+/* Rendu sombre sans tuiles payantes (filtre sur OSM clair) */
+.shop-map .leaflet-tile-pane {
+  filter: invert(1) hue-rotate(180deg) brightness(0.85) contrast(0.95)
+    saturate(0.4);
+}
+
+.shop-map .leaflet-control-attribution {
+  background: rgba(14, 14, 16, 0.75) !important;
+  color: var(--text-muted);
+  font-size: 10px;
+}
+
+.shop-map .leaflet-control-attribution a {
+  color: var(--accent);
+}
+
+.leaflet-popup-content-wrapper {
+  background: var(--bg-elevated);
+  color: var(--text);
+  border-radius: var(--radius);
+  box-shadow: none;
+  border: 1px solid var(--border);
+}
+
+.leaflet-popup-tip {
+  background: var(--bg-elevated);
+}
+
+.shop-marker {
+  background: transparent;
+  border: none;
+}
+
+.shop-marker__dot {
+  display: block;
+  width: 14px;
+  height: 14px;
+  margin: 2px;
+  border-radius: 50%;
+  background: var(--accent);
+  border: 2px solid #0e0e10;
+  box-shadow: 0 0 0 1px var(--accent-dim);
+}

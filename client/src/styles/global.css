@@ -1,0 +1,100 @@
+@font-face {
+  font-family: "KiwiSoda";
+  src: url("../assets/font/KiwiSoda.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src:
+    url("../assets/font/Minecraft.woff2") format("woff2"),
+    url("../assets/font/Minecraft.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src:
+    url("../assets/font/Minecraft-Bold.woff2") format("woff2"),
+    url("../assets/font/Minecraft-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Minecraft";
+  src:
+    url("../assets/font/Minecraft-Italic.woff2") format("woff2"),
+    url("../assets/font/Minecraft-Italic.ttf") format("truetype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+
+:root {
+  --bg: #070709;
+  --bg-elevated: #101014;
+  --bg-hover: #18181f;
+  --border: #2a2438;
+  --text: #f0eef6;
+  --text-muted: #9a92ad;
+  --accent: #c9b8e8;
+  --accent-dim: #8f7eb8;
+  --danger: #c45c5c;
+  --ok: #6a9e7a;
+  --radius: 2px;
+  --font-sans: "Minecraft", system-ui, sans-serif;
+  --font-display: "KiwiSoda", Georgia, serif;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  font-family: var(--font-sans);
+  background:
+    radial-gradient(ellipse 80% 50% at 18% -8%, #1a1228 0%, transparent 55%),
+    radial-gradient(ellipse 55% 40% at 92% 8%, #120e1c 0%, transparent 50%),
+    var(--bg);
+  color: var(--text);
+  line-height: 1.55;
+  font-size: 15px;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: unset;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}

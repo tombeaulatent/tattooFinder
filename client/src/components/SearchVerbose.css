@@ -1,0 +1,51 @@
+.search-verbose {
+  width: 100%;
+  margin-top: 0.65rem;
+}
+
+.search-verbose__toggle {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.25rem 0;
+  border: none;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 0.8rem;
+  cursor: pointer;
+}
+
+.search-verbose__toggle:hover,
+.search-verbose__toggle.is-open {
+  color: var(--accent);
+}
+
+.search-verbose__count {
+  min-width: 1.25rem;
+  padding: 0.05rem 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  font-size: 0.7rem;
+  color: var(--text-muted);
+}
+
+.search-verbose__toggle.is-open .search-verbose__count {
+  border-color: var(--accent-dim);
+  color: var(--accent);
+}
+
+.search-verbose__panel {
+  margin: 0.55rem 0 0;
+  padding: 0.75rem 0.85rem;
+  max-height: 220px;
+  overflow: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #050508;
+  color: #cfc6e0;
+  font-family: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  font-size: 0.75rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}

@@ -1,0 +1,124 @@
+.shop-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.shop-row {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  text-align: left;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--border);
+  padding: 1rem 0.5rem;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.shop-row:hover,
+.shop-row.is-selected {
+  background: var(--bg-hover);
+}
+
+.shop-thumb {
+  width: 72px;
+  height: 72px;
+  object-fit: cover;
+  flex-shrink: 0;
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+}
+
+.shop-thumb--empty {
+  background:
+    linear-gradient(135deg, #1a1a1e 25%, transparent 25%) -8px 0 / 16px 16px,
+    linear-gradient(225deg, #1a1a1e 25%, transparent 25%) -8px 0 / 16px 16px,
+    linear-gradient(315deg, #1a1a1e 25%, transparent 25%) 0 0 / 16px 16px,
+    linear-gradient(45deg, #1a1a1e 25%, #121214 25%) 0 0 / 16px 16px;
+}
+
+.shop-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.shop-title-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.75rem;
+  align-items: baseline;
+}
+
+.shop-title-row h2 {
+  margin: 0;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: normal;
+  letter-spacing: 0.02em;
+}
+
+.shop-distance {
+  font-size: 0.8rem;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.shop-meta {
+  margin: 0.2rem 0 0.5rem;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.shop-facts {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.5rem 1rem;
+  margin: 0 0 0.6rem;
+}
+
+.shop-facts dt {
+  font-size: 0.65rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--text-muted);
+  margin: 0;
+}
+
+.shop-facts dd {
+  margin: 0.1rem 0 0;
+  font-size: 0.9rem;
+  word-break: break-word;
+}
+
+.shop-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.na {
+  color: var(--text-muted);
+  font-style: italic;
+  font-size: 0.85rem;
+}
+
+.shop-empty {
+  color: var(--text-muted);
+  padding: 2rem 0.5rem;
+}
+
+@media (max-width: 480px) {
+  .shop-facts {
+    grid-template-columns: 1fr;
+  }
+
+  .shop-thumb {
+    width: 56px;
+    height: 56px;
+  }
+}
