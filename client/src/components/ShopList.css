@@ -27,7 +27,7 @@
 
 .shop-row:hover,
 .shop-row.is-selected {
-  background: #f6f3fb;
+  background: #b5a0d8;
   border-color: var(--accent-dim);
 }
 
@@ -82,26 +82,9 @@
   color: #5c5668;
 }
 
-.shop-facts {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 0.5rem 1rem;
-  margin: 0 0 0.6rem;
-}
-
-.shop-facts dt {
-  font-size: 0.65rem;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: #7a7388;
-  margin: 0;
-}
-
-.shop-facts dd {
-  margin: 0.1rem 0 0;
-  font-size: 0.9rem;
+.shop-email {
+  margin: 0.15rem 0 0.55rem;
   word-break: break-word;
-  color: #1a1520;
 }
 
 .shop-links {
@@ -131,10 +114,6 @@
 }
 
 @media (max-width: 480px) {
-  .shop-facts {
-    grid-template-columns: 1fr;
-  }
-
   .shop-thumb {
     width: 56px;
     height: 56px;

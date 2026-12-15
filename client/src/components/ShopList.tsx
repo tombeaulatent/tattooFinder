@@ -57,23 +57,18 @@ export function ShopList({ shops, selectedId, onSelect }: Props) {
                 <p className="shop-meta">{shop.address}</p>
               )}
 
-              <dl className="shop-facts">
-                <div>
-                  <dt>Email</dt>
-                  <dd>
-                    {shop.email ? (
-                      <a
-                        href={`mailto:${shop.email}`}
-                        onClick={(e) => e.stopPropagation()}
-                      >
-                        {shop.email}
-                      </a>
-                    ) : (
-                      <span className="na">non disponible</span>
-                    )}
-                  </dd>
-                </div>
-              </dl>
+              <p className="shop-meta shop-email">
+                {shop.email ? (
+                  <a
+                    href={`mailto:${shop.email}`}
+                    onClick={(e) => e.stopPropagation()}
+                  >
+                    {shop.email}
+                  </a>
+                ) : (
+                  <span className="na">Aucun mail trouvé</span>
+                )}
+              </p>
 
               <div className="shop-links">
                 {shop.website && (
