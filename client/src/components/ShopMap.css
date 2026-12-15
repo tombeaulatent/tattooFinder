@@ -54,9 +54,9 @@
   display: block;
   width: 14px;
   height: 14px;
-  margin: 2px;
+  margin: 3px;
   border-radius: 50%;
   background: var(--accent);
-  border: 2px dashed #0e0e10;
-  box-shadow: 0 0 0 1px var(--accent-dim);
+  border: 2px solid #0e0e10;
+  box-shadow: none;
 }
