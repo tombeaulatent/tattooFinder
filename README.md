@@ -1,10 +1,10 @@
 # Application de recherche de salons de tatouage
 Application web locale pour trouver les salons de tatouage autour d’une ville avec contacts enrichis par scraping des sites.
-Ce petit outil a été réalisé à l'aide de l'IA
+Cet outil a été réalisé à l'aide de l'IA
 
 ## Stack
 
-- **Front** : Vite + React + TypeScript, Leaflet (carte sombre)
+- **Front** : Vite + React + TypeScript, Leaflet (carte style googlemap)
 - **Back** : Express + TypeScript
 - **Shared** : `shared/types.ts` (types + rayons communs)
 - **Données** : Nominatim (géocodage), Overpass/OSM (salons), Cheerio (emails / réseaux / effectif)
