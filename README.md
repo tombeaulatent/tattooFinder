@@ -1,5 +1,4 @@
-# Salons tattoo (utilisé pour ma recherche d'apprentissage)
-
+# Application de recherche de salons de tatouage
 Application web locale pour trouver les salons de tatouage autour d’une ville avec contacts enrichis par scraping des sites.
 Ce petit outil a été réalisé à l'aide de l'IA
 
