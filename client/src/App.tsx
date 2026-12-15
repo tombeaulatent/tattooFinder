@@ -7,7 +7,7 @@ import { ShopMap } from "./components/ShopMap";
 import { useSearch } from "./hooks/useSearch";
 import type { FilterMode } from "./types";
 import { downloadCsv, shopsToCsv } from "./utils/csv";
-import { countWithEmail, filterShops } from "./utils/filters";
+import { filterShops } from "./utils/filters";
 import "./App.css";
 
 const FILTERS: ReadonlyArray<[FilterMode, string]> = [
@@ -32,7 +32,6 @@ export default function App() {
   } = useSearch(city, radiusKm);
 
   const filtered = filterShops(result?.shops ?? [], filter);
-  const withEmail = countWithEmail(result?.shops ?? []);
 
   return (
     <div className="app">
@@ -78,9 +77,6 @@ export default function App() {
               <strong>{result.shops.length}</strong> salon
               {result.shops.length > 1 ? "s" : ""} près de{" "}
               <em>{result.center.displayName.split(",")[0]}</em>
-              {" · "}
-              {withEmail} avec email
-              {result.cached ? " · cache" : ""}
             </p>
 
             <div className="toolbar-actions">

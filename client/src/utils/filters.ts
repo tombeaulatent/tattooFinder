@@ -7,7 +7,3 @@ export function filterShops(shops: Shop[], filter: FilterMode): Shop[] {
   }
   return shops;
 }
-
-export function countWithEmail(shops: Shop[]): number {
-  return shops.filter((s) => s.email).length;
-}
