@@ -20,6 +20,9 @@ export default function App() {
   const [city, setCity] = useState("Nice");
   const [radiusKm, setRadiusKm] = useState(15);
   const [filter, setFilter] = useState<FilterMode>("all");
+  const [listFocus, setListFocus] = useState<{ id: string; token: number } | null>(
+    null
+  );
 
   const {
     loading,
@@ -114,6 +117,7 @@ export default function App() {
               <ShopList
                 shops={filtered}
                 selectedId={selectedId}
+                focusRequest={listFocus}
                 onSelect={setSelectedId}
               />
             </section>
@@ -122,7 +126,13 @@ export default function App() {
                 center={result.center}
                 shops={filtered}
                 selectedId={selectedId}
-                onSelect={setSelectedId}
+                onSelect={(id) => {
+                  setSelectedId(id);
+                  setListFocus((prev) => ({
+                    id,
+                    token: (prev?.token ?? 0) + 1,
+                  }));
+                }}
               />
             </section>
           </div>

@@ -1,11 +1,32 @@
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import type { Shop } from "../types";
 import "../styles/ShopList.css";
 
 interface Props {
   shops: Shop[];
   selectedId: string | null;
+  /** Nouveau clic sur la carte : id du salon à amener dans la liste. */
+  focusRequest: { id: string; token: number } | null;
   onSelect: (id: string) => void;
+}
+
+function scrollRowIntoList(el: HTMLElement) {
+  const container = el.closest(".layout-list");
+  if (
+    container instanceof HTMLElement &&
+    container.scrollHeight > container.clientHeight + 1
+  ) {
+    const cRect = container.getBoundingClientRect();
+    const eRect = el.getBoundingClientRect();
+    const delta = eRect.top - cRect.top - (cRect.height - eRect.height) / 2;
+    container.scrollTo({
+      top: container.scrollTop + delta,
+      behavior: "smooth",
+    });
+    return;
+  }
+
+  el.scrollIntoView({ behavior: "smooth", block: "center" });
 }
 
 function ShopThumb({ src, name }: { src?: string; name: string }) {
@@ -26,7 +47,15 @@ function ShopThumb({ src, name }: { src?: string; name: string }) {
   );
 }
 
-export function ShopList({ shops, selectedId, onSelect }: Props) {
+export function ShopList({ shops, selectedId, focusRequest, onSelect }: Props) {
+  const rows = useRef(new Map<string, HTMLButtonElement>());
+
+  useEffect(() => {
+    if (!focusRequest) return;
+    const el = rows.current.get(focusRequest.id);
+    if (el) scrollRowIntoList(el);
+  }, [focusRequest]);
+
   if (shops.length === 0) {
     return (
       <p className="shop-empty">
@@ -42,6 +71,10 @@ export function ShopList({ shops, selectedId, onSelect }: Props) {
         <li key={shop.id}>
           <button
             type="button"
+            ref={(node) => {
+              if (node) rows.current.set(shop.id, node);
+              else rows.current.delete(shop.id);
+            }}
             className={`shop-row${selectedId === shop.id ? " is-selected" : ""}`}
             onClick={() => onSelect(shop.id)}
           >

@@ -19,21 +19,16 @@
 @font-face {
   font-family: "Minecraft";
   src:
-    url("../assets/font/Minecraft-Bold.woff2") format("woff2"),
-    url("../assets/font/Minecraft-Bold.ttf") format("truetype");
-  font-weight: 700;
-  font-style: normal;
-  font-display: swap;
-}
-
-@font-face {
-  font-family: "Minecraft";
-  src:
     url("../assets/font/Minecraft-Italic.woff2") format("woff2"),
     url("../assets/font/Minecraft-Italic.ttf") format("truetype");
   font-weight: 400;
   font-style: italic;
   font-display: swap;
+}
+
+@font-face {
+  font-family: "Emoji";
+  src: url("../assets/font/EmojiFont.ttf") format("truetype");
 }
 
 :root {
@@ -48,8 +43,9 @@
   --danger: #c45c5c;
   --ok: #6a9e7a;
   --radius: 2px;
-  --font-sans: "Minecraft", system-ui, sans-serif;
-  --font-display: "KiwiSoda", Georgia, serif;
+  --font-sans: "Minecraft";
+  --font-display: "KiwiSoda";
+  --font-emoji: "Emoji";
 }
 
 *,
