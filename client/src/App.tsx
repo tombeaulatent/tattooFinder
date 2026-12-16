@@ -8,7 +8,7 @@ import { useSearch } from "./hooks/useSearch";
 import type { FilterMode } from "./types";
 import { downloadCsv, shopsToCsv } from "./utils/csv";
 import { filterShops } from "./utils/filters";
-import "./App.css";
+import "./styles/App.css";
 
 const FILTERS: ReadonlyArray<[FilterMode, string]> = [
   ["all", "Tous"],

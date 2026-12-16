@@ -1,4 +1,4 @@
-import "./Loader.css";
+import "../styles/Loader.css";
 
 interface Props {
   size?: number;

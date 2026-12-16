@@ -79,7 +79,7 @@ export async function performSearch(options: {
     `Centre: ${center.displayName} (${center.lat.toFixed(4)}, ${center.lon.toFixed(4)})`
   );
 
-  dual(emit, "info", "Requête Overpass (salons tattoo)…");
+  dual(emit, "info", "Requête Overpass");
   const rawShops = await findTattooShops(center, radiusKm);
   dual(emit, "info", `Overpass → ${rawShops.length} salon(s)`);
 

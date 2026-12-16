@@ -1,6 +1,6 @@
 import { ALLOWED_RADII } from "../types";
 import { Loader } from "./Loader";
-import "./SearchBar.css";
+import "../styles/SearchBar.css";
 
 interface Props {
   city: string;

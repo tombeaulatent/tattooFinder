@@ -3,7 +3,7 @@ import L from "leaflet";
 import { useEffect } from "react";
 import type { GeoPoint, Shop } from "../types";
 import "leaflet/dist/leaflet.css";
-import "./ShopMap.css";
+import "../styles/ShopMap.css";
 
 /** Marqueur local — pas de CDN / pas de clé API */
 const markerIcon = L.divIcon({

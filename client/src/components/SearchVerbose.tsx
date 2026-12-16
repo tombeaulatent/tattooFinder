@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { SearchLogLine } from "../hooks/useSearch";
-import "./SearchVerbose.css";
+import "../styles/SearchVerbose.css";
 
 interface Props {
   logs: SearchLogLine[];

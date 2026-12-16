@@ -1,6 +1,6 @@
 import { useState } from "react";
 import type { Shop } from "../types";
-import "./ShopList.css";
+import "../styles/ShopList.css";
 
 interface Props {
   shops: Shop[];
