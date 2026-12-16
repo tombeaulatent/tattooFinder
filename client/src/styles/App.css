@@ -129,7 +129,6 @@
 .layout-list {
   max-height: min(70vh, 720px);
   overflow: auto;
-  border-top: 1px solid var(--border);
 }
 
 .layout-map {
