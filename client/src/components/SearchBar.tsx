@@ -56,14 +56,16 @@ export function SearchBar({
 
       <div className="search-actions">
         <button type="submit" className="btn-primary" disabled={loading}>
-          {loading ? (
-            <>
-              <Loader size={16} label="Recherche" />
-              Recherche…
-            </>
-          ) : (
-            "Rechercher"
-          )}
+          <span className="btn-primary-text">
+            {loading ? (
+              <>
+                <Loader size={16} label="Recherche" />
+                Recherche…
+              </>
+            ) : (
+              "Rechercher"
+            )}
+          </span>
         </button>
         <button
           type="button"
